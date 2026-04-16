@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "framer-motion": "^12.38.0",
+    "lottie-react": "^2.4.1"
+  }
+}
